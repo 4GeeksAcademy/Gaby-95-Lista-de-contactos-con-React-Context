@@ -1,0 +1,10 @@
+.contact-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.contact-card:hover {
+
+    transform: translateY(-8px);
+
+}
